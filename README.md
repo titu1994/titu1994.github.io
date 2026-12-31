@@ -1,26 +1,10 @@
-# [Start Bootstrap](http://startbootstrap.com/) - [Grayscale](http://startbootstrap.com/template-overviews/grayscale/)
+# Somshubra Majumdar
 
-[Grayscale](http://startbootstrap.com/template-overviews/grayscale/) is a multipurpose, one page HTML theme for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/). This template features various content sections and a Google Maps section with a custom map marker.
+Personal research site at <https://titu1994.github.io/>. GitHub Pages serves the static files from the root of `master`.
 
-## Getting Started
+To preview locally, run `python3 -m http.server 8000` from the repository root and open <http://localhost:8000/>.
 
-To use this template, choose one of the following options to get started:
-* Download the latest release on Start Bootstrap
-* Fork this repository on GitHub
-
-## Bugs and Issues
-
-Have a bug or an issue with this template? [Open a new issue](https://github.com/IronSummitMedia/startbootstrap-grayscale/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](http://startbootstrap.com/template-overviews/grayscale/).
-
-## Creator
-
-Start Bootstrap was created by and is maintained by **David Miller**, Managing Parter at [Iron Summit Media Strategies](http://www.ironsummitmedia.com/).
-
-* https://twitter.com/davidmillerskt
-* https://github.com/davidtmiller
-
-Start Bootstrap is based on the [Bootstrap](http://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
-
-## Copyright and License
-
-Copyright 2013-2015 Iron Summit Media Strategies, LLC. Code released under the [Apache 2.0](https://github.com/IronSummitMedia/startbootstrap-grayscale/blob/gh-pages/LICENSE) license.
+- Edit `index.html` to update the profile, selected publications, or projects. The full bibliography is on [Google Scholar](https://scholar.google.com/citations?user=h-qsXdwAAAAJ&hl=en&oi=ao).
+- The profile and earlier research/project pages share `assets/profile/site.css`.
+- The résumé is at `resume/resume.pdf`; PySHAC documentation lives in `pyshac/`.
+- The pre-redesign site is preserved on `backup/2026-12-31`.
